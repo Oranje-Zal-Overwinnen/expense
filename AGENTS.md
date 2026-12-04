@@ -71,3 +71,5 @@ samenvatting en localStorage.
 - Werk in fase-commitjes: `feat(phase-n): ...`,
   `test(phase-n): ...`, `docs(phase-n): ...`.
 - AGENTS.md bijwerken met nieuwe patterns vóór elke PR-merge.
+- Gebruik `--body-file` (UTF-8) voor issue/PR bodies; geen
+  multiline strings via PowerShell (backtick-escapes, CP1252).
